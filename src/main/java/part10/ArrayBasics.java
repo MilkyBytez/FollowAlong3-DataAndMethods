@@ -13,19 +13,30 @@ package part10;
 // SECTION B — COMMENTS: when you finish, put a // comment ABOVE every line of code,
 //    saying in YOUR OWN WORDS what that line does. The README shows an example.
 
+// creates the public ArrayBasics class.
 public class ArrayBasics {
+    // main method where the program starts running.
     public static void main(String[] args) {
+        // creates an array that can hold up to 3 car names.
         String[] cars = new String[3];
 
+        // Camaro in the first spot of the array.
         cars[0] = "Camaro";
+        // Corvette in the second spot of the array.
         cars[1] = "Corvette";
+        // Tesla in the third spot of the array.
         cars[2] = "Tesla";
 
+        // prints the car name (Camaro) in the first spot.
         System.out.println(cars[0]);
+        // prints the car name (Corvette) in the second spot.
         System.out.println(cars[1]);
+        // prints the car name (Tesla) in the third spot.
         System.out.println(cars[2]);
 
+        //  for loop goes through each spot in the cars array based off length.
         for (int i = 0; i < cars.length; i++) {
+            // prints the car name at the current spot in the loop.
             System.out.println(cars[i]);
         }
     }
