@@ -13,12 +13,19 @@ public class Challenge {
     // initials("jordan", "smith") should return "J.S."
     // initials("Ada", "Lovelace") should return "A.L."
     public static String initials(String first, String last) {
-        return "";   // YOUR CODE
+        char firstInitial = Character.toUpperCase(first.charAt(0));
+        char lastInitial = Character.toUpperCase(last.charAt(0));
+        return firstInitial + "." + lastInitial + ".";
     }
 
     // swapEnds("code") should return "eodc"
     // swapEnds("a")    should return "a"    (shorter than 2 letters: give it back unchanged)
     public static String swapEnds(String s) {
-        return "";   // YOUR CODE
+        if (s.length() < 2) {
+            return s;
+        }
+        int last = s.length() - 1;
+        return s.charAt(last) + s.substring(1, last) + s.charAt(0);
     }
-}
+    }
+
